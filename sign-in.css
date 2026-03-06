@@ -1,0 +1,63 @@
+body {
+    font-family: Cairo;
+    background: #2257b3;
+    background-image: linear-gradient(90deg, rgba(34, 87, 179, 1) 0%, rgba(232, 232, 232, 1) 61%, rgba(255, 255, 255, 1) 98%);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+}
+
+.main {
+
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border-radius: 13px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    
+}
+.submit,
+.pass,
+.user{
+padding:10px;
+
+}
+.submit{
+margin-left:70px; 
+border-radius:10px; 
+margin-bottom:15x;
+background-color:#0066cc;
+color:white;
+}
+.log-in{
+font-size:23px;
+font-weight:700;
+justify-content:center;
+display:flex; 
+margin-bottom:10px;
+background-color:white;
+ border-radius:10px;
+filter:blur;
+}
+
+.forget:hover{
+color:blue;
+transition:0.5;
+}
+.forget{
+    display: block;
+    margin-bottom: 0px; 
+    padding-bottom: 0px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #333;
+    text-decoration:underline;
+}
+.submit:hover{
+color:#0066cc;
+background-color:white;
+transition:0.5;
+}
